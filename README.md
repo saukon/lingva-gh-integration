@@ -4,7 +4,7 @@ Public, synthetic translation fixtures for testing Lingva's GitHub App integrati
 
 ## Test configuration
 
-- Repository: `usausoft/lingva-gh-integration`
+- Repository: `saukon/lingva-gh-integration`
 - Base branch: `main`
 - Translation root: `translations`
 - Locales: `en`, `ru`
